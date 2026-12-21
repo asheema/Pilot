@@ -27,10 +27,17 @@ jobs:
           rm -rf extracted
           rm -f "$ZIP_FILE"
 
+      - 
       - name: Commit extracted files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add -A
+
+          # Do not include workflow files from the ZIP
+          git reset -- .github/workflows
+
           git commit -m "Extract updated ProposalPilot project" || echo "No changes"
           git push
+
