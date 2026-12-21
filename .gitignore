@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.streamlit/secrets.toml
+storage/*
+!storage/.gitkeep
+data/proposals/*.txt
+!data/proposals/ADD_SEED_PROPOSALS_HERE.txt

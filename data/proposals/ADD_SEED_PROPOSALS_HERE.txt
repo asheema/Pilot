@@ -1,0 +1,1 @@
+Place the assessment's supplied proposal_*.txt examples in this folder. The application automatically ingests all .txt files into Chroma at startup using semantic embeddings. This marker file is ignored by the ingestion pipeline.
